@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Something Special For You ❤️</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background -->
+    <div class="stars"></div>
+    <div class="hearts"></div>
+
+    <!-- STEP 1 -->
+    <section class="step active" id="step1">
+
+        <div class="card">
+
+            <div class="glowing-heart">❤️</div>
+
+            <p class="small-title">A little surprise for you...</p>
+
+            <h1>Hey, Beautiful</h1>
+
+            <p>
+                I made this little place
+                just for you.
+            </p>
+
+            <p class="soft">
+                So take a deep breath...
+                and come with me. ❤️
+            </p>
+
+            <button onclick="nextStep(2)">
+                Begin Our Little Story ✨
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 2 -->
+    <section class="step" id="step2">
+
+        <div class="card">
+
+            <div class="emoji">🌹</div>
+
+            <p class="small-title">First question...</p>
+
+            <h1>Do you know how special you are to me?</h1>
+
+            <p>
+                You're not just someone I love.
+                You're someone who makes my world
+                feel a little brighter.
+            </p>
+
+            <div class="question-buttons">
+
+                <button onclick="nextStep(3)">
+                    Maybe... ❤️
+                </button>
+
+                <button onclick="nextStep(3)">
+                    Tell me... 🥺
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 3 -->
+    <section class="step" id="step3">
+
+        <div class="card letter-card">
+
+            <div class="emoji">💌</div>
+
+            <p class="small-title">Something from my heart...</p>
+
+            <h1>For You</h1>
+
+            <div class="letter">
+
+                <p id="letterText"></p>
+
+            </div>
+
+            <button onclick="nextStep(4)">
+                There's More... ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 4 -->
+    <section class="step" id="step4">
+
+        <div class="card">
+
+            <div class="glowing-heart">💗</div>
+
+            <p class="small-title">Before I continue...</p>
+
+            <h1>Can I ask you something?</h1>
+
+            <p>
+                If you could choose one person
+                to stay beside you through
+                all the beautiful moments
+                still waiting for you...
+            </p>
+
+            <p class="highlight">
+                Who would you choose?
+            </p>
+
+            <button onclick="nextStep(5)">
+                I think I know... 💕
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 5 -->
+    <section class="step" id="step5">
+
+        <div class="card">
+
+            <div class="emoji">🌙</div>
+
+            <p class="small-title">One more question...</p>
+
+            <h1>Will you let me be that person?</h1>
+
+            <p>
+                The person who makes you laugh
+                when you're sad...
+            </p>
+
+            <p>
+                The person who celebrates
+                your happiest moments...
+            </p>
+
+            <p>
+                And the person who chooses you,
+                again and again.
+            </p>
+
+            <button onclick="nextStep(6)">
+                Continue... ❤️
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 6 -->
+    <section class="step" id="step6">
+
+        <div class="proposal-card">
+
+            <div class="ring">💍</div>
+
+            <p class="small-title">
+                And now...
+            </p>
+
+            <h1 class="proposal-title">
+                I Have One Last Question
+            </h1>
+
+            <div class="divider">♡</div>
+
+            <p class="proposal-text">
+                I don't know what tomorrow will bring.
+            </p>
+
+            <p class="proposal-text">
+                But I know who I want beside me
+                while I find out.
+            </p>
+
+            <h2>
+                Will you be mine? ❤️
+            </h2>
+
+            <div class="proposal-buttons">
+
+                <button class="yes-button" onclick="sayYes()">
+                    YES ❤️
+                </button>
+
+                <button
+                    class="no-button"
+                    onclick="moveNoButton(this)">
+                    Not Yet 🙈
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- STEP 7 -->
+    <section class="step" id="step7">
+
+        <div class="celebration">
+
+            <div class="huge-heart">
+                ❤️
+            </div>
+
+            <div class="confetti">✨ 💕 ✨</div>
+
+            <p class="small-title">
+                You just made my world brighter...
+            </p>
+
+            <h1>
+                SHE SAID YES! 🥹❤️
+            </h1>
+
+            <p>
+                From this moment...
+            </p>
+
+            <p>
+                Let's make thousands of beautiful
+                memories together.
+            </p>
+
+            <h2>
+                I Love You ❤️
+            </h2>
+
+            <p class="forever">
+                Today. Tomorrow. Always.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
